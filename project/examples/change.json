@@ -1,0 +1,28 @@
+{
+ "inference": [
+  {
+   "q": "READ\nStart closest to the bin. I need a blue triangle.",
+   "raw": "[\"blue\",\"triangle\",\"near\",2]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"triangle\",\"near\",2]\nA left near bench ? ? stable\nB right far bench ? ? stable",
+   "raw": "[\"SCAN A\"]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"triangle\",\"near\",2]\nA left near reader blue triangle stable\nB right far bench ? ? stable",
+   "raw": "[\"KEEP A\"]"
+  },
+  {
+   "q": "READ\nStart closest to the bin. I need a blue triangle.\nSeen in order: A blue triangle\nUpdate: Actually, make that a blue circle.",
+   "raw": "[\"blue\",\"circle\",\"near\",2]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"circle\",\"near\",2]\nA left near reader blue triangle stable\nB right far bench ? ? shifted",
+   "raw": "[\"RETURN A\",\"REFIND B\",\"SCAN B\"]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"circle\",\"near\",2]\nA left near bench blue triangle stable\nB right far reader blue circle stable",
+   "raw": "[\"KEEP B\"]"
+  }
+ ]
+}

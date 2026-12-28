@@ -1,0 +1,16 @@
+{
+ "inference": [
+  {
+   "q": "READ\nFind a blue triangle. Check the carton by the green bin first.",
+   "raw": "[\"blue\",\"triangle\",\"near\",2]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"triangle\",\"near\",2]\nA left near bench ? ? stable\nB right far bench ? ? stable",
+   "raw": "[\"SCAN A\"]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"triangle\",\"near\",2]\nA left near reader blue triangle stable\nB right far bench ? ? stable",
+   "raw": "[\"KEEP A\"]"
+  }
+ ]
+}

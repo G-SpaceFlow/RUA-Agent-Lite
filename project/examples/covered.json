@@ -1,0 +1,12 @@
+{
+ "inference": [
+  {
+   "q": "READ\nFind a blue circle. Check the carton by the green bin first.",
+   "raw": "[\"blue\",\"circle\",\"near\",2]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"circle\",\"near\",2]\nA left near bench ? ? stable\nB right far bench ? ? stable",
+   "raw": "[\"SCAN A\"]"
+  }
+ ]
+}

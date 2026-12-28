@@ -1,0 +1,36 @@
+{
+ "inference": [
+  {
+   "q": "READ\nI need the orange square. Start with the one on your right.",
+   "raw": "[\"orange\",\"square\",\"right\",2]"
+  },
+  {
+   "q": "PLAN [\"orange\",\"square\",\"right\",2]\nA left near bench ? ? stable\nB right far bench ? ? stable",
+   "raw": "[\"SCAN B\"]"
+  },
+  {
+   "q": "PLAN [\"orange\",\"square\",\"right\",2]\nA left near bench ? ? stable\nB right far reader green triangle stable",
+   "raw": "[\"RETURN B\",\"SCAN A\"]"
+  },
+  {
+   "q": "PLAN [\"orange\",\"square\",\"right\",2]\nA left near bench ? ? shifted\nB right far reader green triangle stable",
+   "raw": "[\"RETURN B\",\"REFIND A\",\"SCAN A\"]"
+  },
+  {
+   "q": "PLAN [\"orange\",\"square\",\"right\",2]\nA left near reader orange square stable\nB right far bench green triangle stable",
+   "raw": "[\"KEEP A\"]"
+  },
+  {
+   "q": "READ\nI need the orange square. Start with the one on your right.\nSeen in order: B green triangle, A orange square\nUpdate: Change of plan. Keep the green triangle instead.",
+   "raw": "[\"green\",\"triangle\",\"right\",2]"
+  },
+  {
+   "q": "PLAN [\"green\",\"triangle\",\"right\",2]\nA left near reader orange square stable\nB right far bench green triangle stable",
+   "raw": "[\"RETURN A\",\"SCAN B\"]"
+  },
+  {
+   "q": "PLAN [\"green\",\"triangle\",\"right\",2]\nA left near bench orange square stable\nB right far reader green triangle stable",
+   "raw": "[\"KEEP B\"]"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "inference": [
+  {
+   "q": "READ\nFind a blue circle. Check the carton by the green bin first.",
+   "raw": "[\"blue\",\"circle\",\"near\",2]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"circle\",\"near\",2]\nA left near bench ? ? stable\nB right far bench ? ? stable",
+   "raw": "[\"SCAN A\"]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"circle\",\"near\",2]\nA left near reader blue triangle stable\nB right far bench ? ? stable",
+   "raw": "[\"RETURN A\",\"SCAN B\"]"
+  },
+  {
+   "q": "PLAN [\"blue\",\"circle\",\"near\",2]\nA left near bench blue triangle stable\nB right far reader orange circle stable",
+   "raw": "[\"RETURN B\",\"EMPTY\"]"
+  }
+ ]
+}
